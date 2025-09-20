@@ -2,6 +2,10 @@
 
 NeuroDetect is an interactive web application built with Streamlit that uses a powerful XGBoost machine learning model to detect epileptic seizure activity from EEG data segments. The application provides instant predictions, interactive visualizations, and AI-generated clinical insights using Google's Gemini API.
 
+### ➡️ [**Live Demo Link**](https://eeg-seizure-app-bmw9fxgdyp6kuivr5gfxc7.streamlit.app/)
+
+NeuroDetect is an interactive web application built with Streamlit...
+
 ## 🚀 Features
 
 * **Accurate Seizure Detection:** Utilizes an XGBoost model with **99.44%** cross-subject generalization accuracy.
